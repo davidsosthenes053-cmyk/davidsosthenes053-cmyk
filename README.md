@@ -23,4 +23,4 @@ Looking for a software, web or full-stack internship from March 2027.
 
 ## Contact
 
-davidsosthenes053@icloud.com
+davidsosthenes053@gmail.com
