@@ -2,7 +2,7 @@
 
 Software Engineering diploma student at Asia Pacific University (APU), Kuala Lumpur. I design, build and deploy full-stack web apps, mostly with React and Supabase.
 
-Looking for a software, web or full-stack internship from March 2027.
+Looking for a software, web or full-stack internship from 15 March to 6 June 2027.
 
 ## Projects
 
