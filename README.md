@@ -1,0 +1,26 @@
+# David Sosthenes Nyakia
+
+Software Engineering diploma student at Asia Pacific University (APU), Kuala Lumpur. I design, build and deploy full-stack web apps, mostly with React and Supabase.
+
+Looking for a software, web or full-stack internship from March 2027.
+
+## Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [Hara Makers](https://github.com/davidsosthenes053-cmyk/haraMakers) | Admin platform for a Malaysian plastic-upcycling social enterprise | React, Supabase, Tailwind CSS |
+| [APU GymHub](https://github.com/davidsosthenes053-cmyk/APUgymhub) | Gym management app for the APU campus gym ([live](https://ap-ugymhub.vercel.app)) | React, Supabase, Billplz |
+| [Senja](https://github.com/davidsosthenes053-cmyk/senja) | Expert system and chatbot about the bedug drum ([live](https://senja-bedug.vercel.app)) | Dialogflow ES, Node.js, React |
+| [ShareRide](https://github.com/davidsosthenes053-cmyk/shareride) | Campus carpooling app with driver, passenger and admin roles | PHP, MySQL |
+| [Trading Engine](https://github.com/davidsosthenes053-cmyk/trading-engine) | Rule-based engine that turns market data into trading plans | Python, pandas |
+
+## Tech
+
+- **Languages:** JavaScript, SQL, PHP, Python, Java, HTML, CSS
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend and data:** Supabase (PostgreSQL, Auth, Edge Functions), MySQL, Node.js
+- **Tools:** Git, GitHub, Vercel, Dialogflow ES
+
+## Contact
+
+davidsosthenes053@icloud.com
