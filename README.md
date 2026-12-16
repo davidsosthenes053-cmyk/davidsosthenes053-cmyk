@@ -9,7 +9,7 @@ Looking for a software, web or full-stack internship from 15 March to 6 June 202
 | Project | Description | Stack |
 |---|---|---|
 | [Hara Makers](https://github.com/davidsosthenes053-cmyk/haraMakers) | Admin platform for a Malaysian plastic-upcycling social enterprise | React, Supabase, Tailwind CSS |
-| [APU GymHub](https://github.com/davidsosthenes053-cmyk/APUgymhub) | Gym management app for the APU campus gym ([live](https://ap-ugymhub.vercel.app)) | React, Supabase, Billplz |
+| [APU GymHub](https://github.com/davidsosthenes053-cmyk/APUgymhub) | Gym management app for the APU campus gym ([live](https://ap-ugymhub.vercel.app)) | React, Supabase |
 | [Senja](https://github.com/davidsosthenes053-cmyk/senja) | Expert system and chatbot about the bedug drum ([live](https://senja-bedug.vercel.app)) | Dialogflow ES, Node.js, React |
 | [ShareRide](https://github.com/davidsosthenes053-cmyk/shareride) | Campus carpooling app with driver, passenger and admin roles | PHP, MySQL |
 | [Trading Engine](https://github.com/davidsosthenes053-cmyk/trading-engine) | Rule-based engine that turns market data into trading plans | Python, pandas |
