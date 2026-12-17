@@ -18,7 +18,7 @@ Looking for a software, web or full-stack internship from 15 March to 6 June 202
 
 - **Languages:** JavaScript, SQL, PHP, Python, Java, HTML, CSS
 - **Frontend:** React, Vite, Tailwind CSS
-- **Backend and data:** Supabase (PostgreSQL, Auth, Edge Functions), MySQL, Node.js
+- **Backend and data:** Supabase (PostgreSQL, Auth), MySQL, Node.js
 - **Tools:** Git, GitHub, Vercel, Dialogflow ES
 
 ## Contact
